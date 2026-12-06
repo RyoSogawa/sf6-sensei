@@ -71,7 +71,7 @@
       "pushback": null,
       "recovery": 9,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -136,7 +136,7 @@
       "pushback": null,
       "recovery": 20,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -203,7 +203,7 @@
       "pushback": null,
       "recovery": 17,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -260,7 +260,7 @@
       "pushback": null,
       "recovery": 35,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -324,7 +324,7 @@
       "pushback": null,
       "recovery": 21,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -391,7 +391,7 @@
       "pushback": null,
       "recovery": 28,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -458,7 +458,7 @@
       "pushback": null,
       "recovery": 25,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -525,7 +525,7 @@
       "pushback": null,
       "recovery": 25,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -593,7 +593,7 @@
       "pushback": null,
       "recovery": 19,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -660,7 +660,7 @@
       "pushback": null,
       "recovery": 70,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -727,7 +727,7 @@
       "pushback": null,
       "recovery": 70,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -794,7 +794,7 @@
       "pushback": null,
       "recovery": 22,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -861,7 +861,7 @@
       "pushback": null,
       "recovery": 24,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -906,14 +906,14 @@
       "juggle": {
         "increase": "0,0,1,1",
         "limit": "5x3,6",
-        "start": "3"
+        "start": "3(2)"
       },
       "name": {
         "en": "HP Alon (Bayani)",
         "ja": null
       },
       "notes": {
-        "en": "Spends the Bayani Mode enhancement; 3f less recovery on block; Yasmine performs the final hit on block unlike the standard version (safe on block and deals more Drive Damage); decent pressure tool vs. Burnout (but opponent can walk back to avoid throws and prevent a 2LK chain from comboing); launches opponents high into a limited juggle state (much more rewarding than non-Bayani version, juggles into 5HP / DR~2HP / 623HK / Supers); always a true blockstring from Daloy ng Tubig starter; deals 0.1 bars of Drive Damage on a normal hit during SA2 Bayani Mode install",
+        "en": "Spends the Bayani Mode enhancement; 3f less recovery on block; Yasmine performs the final hit on block unlike the standard version (safe on block and deals more Drive Damage); decent pressure tool vs. Burnout (but opponent can walk back to avoid throws and prevent a 2LK chain from comboing); launches opponents high into a limited juggle state (much more rewarding than non-Bayani version, juggles into 5HP / DR~2HP / 623HK / Supers); always a true blockstring from Daloy ng Tubig starter; deals 0.1 bars of Drive Damage on a normal hit during SA2 Bayani Mode install; juggle start value is lower during SA2 install",
         "ja": null
       },
       "onBlock": -3,
@@ -928,7 +928,7 @@
       "pushback": null,
       "recovery": 26,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -984,7 +984,7 @@
       "pushback": null,
       "recovery": 11,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -1041,7 +1041,7 @@
       "pushback": null,
       "recovery": 11,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -1104,7 +1104,7 @@
       "pushback": null,
       "recovery": 12,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -1170,7 +1170,7 @@
       "pushback": null,
       "recovery": 12,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -1236,7 +1236,7 @@
       "pushback": null,
       "recovery": 12,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -1302,7 +1302,7 @@
       "pushback": null,
       "recovery": 12,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -1369,7 +1369,7 @@
       "pushback": null,
       "recovery": 22,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -1436,7 +1436,7 @@
       "pushback": null,
       "recovery": 24,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -1503,7 +1503,7 @@
       "pushback": null,
       "recovery": 20,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -1570,7 +1570,7 @@
       "pushback": null,
       "recovery": 22,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -1637,7 +1637,7 @@
       "pushback": null,
       "recovery": 24,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -1704,7 +1704,7 @@
       "pushback": null,
       "recovery": 22,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -1771,7 +1771,7 @@
       "pushback": null,
       "recovery": 22,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -1838,7 +1838,7 @@
       "pushback": null,
       "recovery": 24,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -1905,7 +1905,7 @@
       "pushback": null,
       "recovery": 20,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -1972,7 +1972,7 @@
       "pushback": null,
       "recovery": 25,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -2046,7 +2046,7 @@
       "pushback": null,
       "recovery": 23,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -2118,7 +2118,7 @@
       },
       "recovery": 10,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -2196,7 +2196,7 @@
       },
       "recovery": 8,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -2270,7 +2270,7 @@
       "pushback": null,
       "recovery": 19,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -2337,7 +2337,7 @@
       "pushback": null,
       "recovery": 25,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -2411,7 +2411,7 @@
       "pushback": null,
       "recovery": 16,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -2484,7 +2484,7 @@
       "pushback": null,
       "recovery": 22,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -2544,7 +2544,7 @@
       "pushback": null,
       "recovery": 23,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -2598,7 +2598,7 @@
       "pushback": null,
       "recovery": null,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -2663,7 +2663,7 @@
       "pushback": null,
       "recovery": 20,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -2737,7 +2737,7 @@
       "pushback": null,
       "recovery": 15,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -2811,7 +2811,7 @@
       "pushback": null,
       "recovery": 12,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -2890,7 +2890,7 @@
       },
       "recovery": 7,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -2961,7 +2961,7 @@
       "pushback": null,
       "recovery": 14,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -3031,7 +3031,7 @@
       "pushback": null,
       "recovery": 19,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -3098,7 +3098,7 @@
       "pushback": null,
       "recovery": 33,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -3165,7 +3165,7 @@
       "pushback": null,
       "recovery": 23,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -3235,7 +3235,7 @@
       "pushback": null,
       "recovery": 18,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -3306,7 +3306,7 @@
       "pushback": null,
       "recovery": 27,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -3371,7 +3371,7 @@
       "pushback": null,
       "recovery": 175,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -3425,7 +3425,7 @@
       "pushback": null,
       "recovery": null,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -3489,7 +3489,7 @@
       "pushback": null,
       "recovery": 27,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -3556,7 +3556,7 @@
       "pushback": null,
       "recovery": 27,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -3623,7 +3623,7 @@
       "pushback": null,
       "recovery": 27,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -3690,7 +3690,7 @@
       "pushback": null,
       "recovery": 27,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -3757,7 +3757,7 @@
       "pushback": null,
       "recovery": 26,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -3821,7 +3821,7 @@
       "pushback": null,
       "recovery": 26,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -3885,7 +3885,7 @@
       "pushback": null,
       "recovery": 18,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -3939,7 +3939,7 @@
       "pushback": null,
       "recovery": null,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -4001,7 +4001,7 @@
       "pushback": null,
       "recovery": 406,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -4067,7 +4067,7 @@
       "pushback": null,
       "recovery": 35,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -4131,7 +4131,7 @@
       "pushback": null,
       "recovery": 3,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -4195,7 +4195,7 @@
       "pushback": null,
       "recovery": 3,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -4259,7 +4259,7 @@
       "pushback": null,
       "recovery": 3,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -4323,7 +4323,7 @@
       "pushback": null,
       "recovery": 3,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -4387,7 +4387,7 @@
       "pushback": null,
       "recovery": 3,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -4451,7 +4451,7 @@
       "pushback": null,
       "recovery": 3,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -4511,7 +4511,7 @@
       "pushback": null,
       "recovery": 23,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -4571,7 +4571,7 @@
       "pushback": null,
       "recovery": 33,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -4626,7 +4626,7 @@
       "pushback": null,
       "recovery": 15,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -4681,7 +4681,7 @@
       "pushback": null,
       "recovery": 15,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:03.381Z",
+        "fetchedAt": "2026-12-06T00:04:03.672Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Yasmine/Frame_data"
       },
@@ -4695,7 +4695,7 @@
     "ja": null
   },
   "source": {
-    "fetchedAt": "2026-11-01T00:01:59.250Z",
+    "fetchedAt": "2026-12-06T00:03:57.689Z",
     "license": "CC-BY-SA",
     "url": "https://wiki.supercombo.gg/w/Street_Fighter_6"
   }

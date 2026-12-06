@@ -32,7 +32,7 @@ import c_terry from './terry.json'
 import c_yasmine from './yasmine.json'
 import c_zangief from './zangief.json'
 
-export const generatedAt = '2026-11-01T00:01:59.250Z'
+export const generatedAt = '2026-12-06T00:03:57.689Z'
 
 export default [
   c_aki,
