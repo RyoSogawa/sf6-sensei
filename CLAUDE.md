@@ -8,7 +8,7 @@ Street Fighter 6 のフレームデータを ChatGPT から参照できる MCP �
 
 ## コマンド
 
-pnpm workspace モノレポ（Node 24, pnpm 11。バージョンは `mise.toml` で固定）。ルートから:
+pnpm workspace モノレポ（Node 24, pnpm 12。バージョンは `mise.toml` で固定）。ルートから:
 
 ```sh
 pnpm install

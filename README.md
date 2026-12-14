@@ -65,7 +65,7 @@ See [`docs/spec.md`](./docs/spec.md) and [`docs/data-model.md`](./docs/data-mode
 
 ## Development
 
-Requires **Node 24** and **pnpm 11** (pinned via `mise.toml`).
+Requires **Node 24** and **pnpm 12** (pinned via `mise.toml`).
 
 ```sh
 pnpm install

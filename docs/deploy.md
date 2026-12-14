@@ -25,7 +25,7 @@ MCP サーバー(`apps/mcp-server`)を Cloudflare Workers にデプロイし、C
 
 ### 2. workerd の build script を承認 (保護設定・あなたが実施)
 
-`wrangler deploy` には workerd のバイナリが要る。pnpm 11 は build script を既定で保留する
+`wrangler deploy` には workerd のバイナリが要る。pnpm 11 以降は build script を既定で保留する
 （`pnpm-workspace.yaml` の `allowBuilds` で全 `false`）ので、デプロイ時のみ承認が必要。
 
 `pnpm-workspace.yaml` の `allowBuilds` で `workerd: true` にする（必要なら `esbuild: true` も）。
