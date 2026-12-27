@@ -85,7 +85,7 @@
       "pushback": null,
       "recovery": 38,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -118,7 +118,7 @@
       },
       "driveRushCancel": null,
       "hitstop": 13,
-      "hitstun": 29,
+      "hitstun": 30,
       "id": "manon__214hk",
       "input": {
         "numpad": "214HK",
@@ -135,12 +135,12 @@
         "ja": null
       },
       "notes": {
-        "en": "Forces crouch on hit; 1st active frame can only hit airborne opponents (functionally 21f startup); works as a low crush but not actually airborne",
+        "en": "1st active frame can only hit airborne or standing opponents (functionally 21f startup as an overhead); active frames 2-4 force crouch on hit and can link into 2LP at close range; forces stand on the 1st active frame unless it lands as a Punish Counter (this prevents Manon from getting the +4 link if the opponent switches from stand block to crouch block during a true blockstring)",
         "ja": null
       },
-      "onBlock": -9,
+      "onBlock": -10,
       "onHit": 3,
-      "onPerfectParry": -24,
+      "onPerfectParry": -25,
       "onPunishCounter": 7,
       "projectileSpeed": null,
       "properties": [
@@ -150,7 +150,7 @@
       "pushback": null,
       "recovery": 24,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -216,7 +216,7 @@
       "pushback": null,
       "recovery": 22,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -280,7 +280,7 @@
       "pushback": null,
       "recovery": 36,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -346,7 +346,7 @@
       "pushback": null,
       "recovery": 22,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -412,7 +412,7 @@
       "pushback": null,
       "recovery": 65,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -473,7 +473,7 @@
       "pushback": null,
       "recovery": 72,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -534,7 +534,7 @@
       "pushback": null,
       "recovery": 72,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -602,7 +602,7 @@
       "pushback": null,
       "recovery": 22,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -670,7 +670,7 @@
       "pushback": null,
       "recovery": 30,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -738,7 +738,7 @@
       "pushback": null,
       "recovery": 25,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -790,7 +790,7 @@
         "ja": null
       },
       "notes": {
-        "en": "Strong anti-air but cannot hit cross-up; SA3 cancel occurs on 2nd hit (allows it to combo vs. grounded opponents); the 1st hit can whiff when canceled into at max range (SA3 cancel at this range usually whiffs and has a much shorter hitconfirm window)",
+        "en": "Strong anti-air but cannot hit cross-up; SA3 cancel occurs on 2nd hit (allows it to combo vs. grounded opponents); the 1st hit can whiff when canceled into at max range (SA3 cancel at this range usually whiffs and has a much shorter hitconfirm window); leaves opponent close enough for LP/OD command grab on hit if used from 2LK~5LP or 2LK~2LP (OD command grab works more consistently against midscreen back walk)",
         "ja": null
       },
       "onBlock": -15,
@@ -806,7 +806,7 @@
       "pushback": null,
       "recovery": 29,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -874,7 +874,7 @@
       "pushback": null,
       "recovery": 37,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -942,7 +942,7 @@
       "pushback": null,
       "recovery": 27,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -1010,7 +1010,7 @@
       "pushback": null,
       "recovery": 34,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -1076,7 +1076,7 @@
       "pushback": null,
       "recovery": 34,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -1136,7 +1136,7 @@
       "pushback": null,
       "recovery": 27,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -1200,7 +1200,7 @@
       "pushback": null,
       "recovery": 22,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -1256,7 +1256,7 @@
       "pushback": null,
       "recovery": 31,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -1320,7 +1320,7 @@
       "pushback": null,
       "recovery": 20,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -1387,7 +1387,7 @@
       "pushback": null,
       "recovery": 27,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -1458,7 +1458,7 @@
       "pushback": null,
       "recovery": 21,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -1523,7 +1523,7 @@
       "pushback": null,
       "recovery": 26,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -1595,7 +1595,7 @@
       },
       "recovery": 13,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -1673,7 +1673,7 @@
       },
       "recovery": 11,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -1740,7 +1740,7 @@
       "pushback": null,
       "recovery": 16,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -1814,7 +1814,7 @@
       "pushback": null,
       "recovery": 11,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -1883,7 +1883,7 @@
       "pushback": null,
       "recovery": 32,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -1957,7 +1957,7 @@
       "pushback": null,
       "recovery": 17,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -2017,7 +2017,7 @@
       "pushback": null,
       "recovery": 23,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -2087,7 +2087,7 @@
       "pushback": null,
       "recovery": 19,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -2157,7 +2157,7 @@
       "pushback": null,
       "recovery": 21,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -2211,7 +2211,7 @@
       "pushback": null,
       "recovery": null,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -2276,7 +2276,7 @@
       "pushback": null,
       "recovery": 23,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -2347,7 +2347,7 @@
       "pushback": null,
       "recovery": 20,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -2412,7 +2412,7 @@
       "pushback": null,
       "recovery": 17,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -2486,7 +2486,7 @@
       "pushback": null,
       "recovery": 12,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -2564,7 +2564,7 @@
       },
       "recovery": 10,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -2638,7 +2638,7 @@
       "pushback": null,
       "recovery": 18,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -2713,7 +2713,7 @@
       "pushback": null,
       "recovery": 15,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -2774,7 +2774,7 @@
       "pushback": null,
       "recovery": 17,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -2828,7 +2828,7 @@
       "pushback": null,
       "recovery": null,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -2885,7 +2885,7 @@
       "pushback": null,
       "recovery": 53,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -2945,7 +2945,7 @@
       "pushback": null,
       "recovery": 48,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -3005,7 +3005,7 @@
       "pushback": null,
       "recovery": 50,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -3065,7 +3065,7 @@
       "pushback": null,
       "recovery": 50,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -3132,7 +3132,7 @@
       "pushback": null,
       "recovery": 26,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -3196,7 +3196,7 @@
       "pushback": null,
       "recovery": 26,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -3247,7 +3247,7 @@
       "pushback": null,
       "recovery": null,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -3299,7 +3299,7 @@
       },
       "onBlock": -3,
       "onHit": 35,
-      "onPerfectParry": -35,
+      "onPerfectParry": -3,
       "onPunishCounter": null,
       "projectileSpeed": null,
       "properties": [
@@ -3310,7 +3310,7 @@
       "pushback": null,
       "recovery": 35,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -3374,7 +3374,7 @@
       "pushback": null,
       "recovery": 3,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -3438,7 +3438,7 @@
       "pushback": null,
       "recovery": 3,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -3502,7 +3502,7 @@
       "pushback": null,
       "recovery": 3,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -3563,7 +3563,7 @@
       "pushback": null,
       "recovery": 3,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -3627,7 +3627,7 @@
       "pushback": null,
       "recovery": 3,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -3692,7 +3692,7 @@
       "pushback": null,
       "recovery": 3,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -3752,7 +3752,7 @@
       "pushback": null,
       "recovery": 23,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -3812,7 +3812,7 @@
       "pushback": null,
       "recovery": 33,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -3867,7 +3867,7 @@
       "pushback": null,
       "recovery": 15,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -3922,7 +3922,7 @@
       "pushback": null,
       "recovery": 15,
       "source": {
-        "fetchedAt": "2026-11-01T00:02:02.878Z",
+        "fetchedAt": "2026-12-27T00:02:27.795Z",
         "license": "CC-BY-SA",
         "url": "https://wiki.supercombo.gg/w/Street_Fighter_6/Manon/Frame_data"
       },
@@ -3936,7 +3936,7 @@
     "ja": null
   },
   "source": {
-    "fetchedAt": "2026-11-01T00:01:59.250Z",
+    "fetchedAt": "2026-12-27T00:02:24.396Z",
     "license": "CC-BY-SA",
     "url": "https://wiki.supercombo.gg/w/Street_Fighter_6"
   }
